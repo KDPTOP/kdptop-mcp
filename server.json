@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.kdptop/kdptop",
+  "title": "KDPTop",
+  "description": "Amazon KDP book market data: best sellers, rank history, sales estimates, niches, authors.",
+  "version": "1.0.0",
+  "websiteUrl": "https://kdptop.com/ai",
+  "repository": {
+    "url": "https://github.com/KDPTOP/kdptop-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kdptop.com/api/mcp"
+    }
+  ]
+}
