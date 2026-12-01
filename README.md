@@ -1,5 +1,8 @@
 # KDPTop MCP server
 
+[![KDPTop MCP connector](https://glama.ai/mcp/connectors/com.kdptop/kdptop/badges/score.svg)](https://glama.ai/mcp/connectors/com.kdptop/kdptop)
+
+
 Amazon KDP book market data for AI assistants. Ask Claude, ChatGPT, Cursor or any MCP client which book niches have
 room, what sells in a category, how a book's rank and price moved, and what a sales rank means in copies a day.
 
